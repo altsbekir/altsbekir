@@ -1,19 +1,24 @@
-# 👋 Bekir Alataş
+# Bekir ALATAŞ || AI & Data Engineering Student | Machine Learning
 
-## 🖤 About Me
-I am a 1st year student in the Department of Artificial Intelligence and Data Engineering at Fırat University. I am interested in artificial intelligence, machine learning, the defense industry, and mobile development. I am currently working mainly with C++, Python, and machine learning. I feel more confident with C programming. My English level is B1 and I am actively working to improve it. I enjoy talking about software development, career planning, learning roadmaps for beginners, algorithmic thinking, and building projects.
+I am a first-year Artificial Intelligence and Data Engineering student focused on data-driven systems, machine learning, and AI architectures.
 
-## 🖤 Tech Stack
-I actively work with C, C++, and Python. I use basic libraries such as NumPy and Pandas. I use Git for version control and try to manage my projects in an organized way.
+### Technical Focus
 
-## 🖤 Contact
-If you want to get in touch with me, you can send an email to bekiralatas2332@gmail.com or connect with me on LinkedIn: https://www.linkedin.com/in/bekir-alataş-5861a53a1
+**Machine Learning:** Strengthening my statistical and algorithmic foundations to extract meaningful patterns from data and develop predictive models.
+**Natural Language Processing (NLP):** Researching the structural analysis of textual data, sentiment analysis algorithms, and the underlying principles of language models.
+**Computer Vision:** Building a theoretical framework for algorithms that process, analyze, and interpret visual data in computational systems.
+**Programming Languages:** Established a solid foundation in system and algorithm logic with C. Currently, I am actively learning and working with Python and C++, applying them to develop data-centric projects.
 
-## 🖤 Hakkımda
-Fırat Üniversitesi Yapay Zeka ve Veri Mühendisliği bölümünde 1. sınıf öğrencisiyim. Yapay zeka, makine öğrenmesi, savunma sanayi ve mobil geliştirme alanlarına ilgi duyuyorum. Şu anda ağırlıklı olarak C++, Python ve makine öğrenmesi üzerine çalışıyorum. Özellikle C programlama konusunda kendimi daha güçlü hissediyorum. İngilizce seviyem B1 düzeyinde ve aktif olarak geliştirmeye devam ediyorum. Yazılım, kariyer planları, yazılıma yeni başlayanlar için yol haritaları, algoritma mantığı ve proje geliştirme üzerine sohbet etmeyi seviyorum.
+### Strategic Pursuits
 
-## 🖤 Kullandığım Teknolojiler
-C, C++ ve Python dilleriyle aktif olarak çalışıyorum. Temel seviyede NumPy ve Pandas gibi kütüphaneleri kullanıyorum. Sürüm kontrolü için Git kullanıyorum ve projelerimi düzenli bir şekilde yönetmeye çalışıyorum.
+**Financial Anomaly Detection:** Investigating the use of Natural Language Processing (NLP) techniques to identify market manipulation by analyzing Twitter data and official corporate disclosures (KAP).
+**Competitive Software Engineering:** Prototyping scalable AI solutions and data architectures targeted for high-stakes national technology competitions (Teknofest 2026).
+**Language Proficiency:** Currently holding a B1 proficiency in English. I am actively continuing my language studies to closely follow global literature, academic papers, and international technical documentation.
 
-## 🖤 İletişim
-Benimle iletişime geçmek istersen bekiralatas2332@gmail.com adresinden mail atabilirsin ya da LinkedIn profilim üzerinden bağlantı kurabilirsin: https://www.linkedin.com/in/bekir-alataş-5861a53a1
+### Active Development
+
+* **Market Manipulation Detector (Research Phase):** Designing a data collection and processing architecture that aggregates social media sentiment (Twitter) and official public disclosures (KAP) to train an anomaly-detection machine learning model.
+* **Python Ecosystem Mastery:** Actively engaged in a comprehensive Python development program to standardize modern coding practices, master data science libraries, and deepen my algorithmic thinking.
+
+---
+**Contact:** https://www.linkedin.com/in/bekir-alataş-5861a53a1  • bekiralatas2332@gmail.com
