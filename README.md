@@ -84,3 +84,10 @@
     </td>
   </tr>
 </table>
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img src="./profile/stats.svg" height="165" alt="GitHub stats" />
+  <img src="./profile/top-langs.svg" height="165" alt="Most used languages" />
+</p>
